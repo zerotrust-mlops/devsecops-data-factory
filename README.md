@@ -8,7 +8,7 @@
 [![Python](https://img.shields.io/badge/Python-3.11%20Slim%20(Non--Root)-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Security Suite](https://img.shields.io/badge/Exploit%20Suite-3%2F3%20Passed-15803D?style=for-the-badge&logo=checkmarx&logoColor=white)](#empirical-security-verification--exploit-proof-suite)
 
-> **Enterprise-hardened, Zero-Trust MLOps Data Factory** built across three decoupled GitOps repositories. Provisions an isolated Amazon EKS cluster with modular Terraform, enforces container supply-chain governance via **Kyverno** admission webhooks, isolates pod networking at the Linux kernel level via **AWS VPC CNI native eBPF**, eliminates static credentials with **IAM Roles for Service Accounts (IRSA)**, and validates every security control empirically with an automated penetration test suite.
+> **Enterprise-hardened, Zero-Trust MLOps Data Factory** under the [**`zerotrust-mlops`**](https://github.com/zerotrust-mlops) organization, built across three decoupled GitOps repositories. Provisions an isolated Amazon EKS cluster with modular Terraform, enforces container supply-chain governance via **Kyverno** admission webhooks, isolates pod networking at the Linux kernel level via **AWS VPC CNI native eBPF**, eliminates static credentials with **IAM Roles for Service Accounts (IRSA)**, and validates every security control empirically with an automated penetration test suite.
 
 ---
 
@@ -96,9 +96,9 @@ To enforce clean separation of concerns, independent CI/CD lifecycles, and minim
 
 | Repository | Remote URL | Ownership & Responsibility |
 | :--- | :--- | :--- |
-| **1. Application & CI** | [`github.com/ahyahya1616/devsecops-data-factory`](https://github.com/ahyahya1616/devsecops-data-factory) | Python financial ingestion agent (`scraper.py`), hardened multi-stage `Dockerfile`, pinned `requirements.txt`, GitHub Actions + Trivy CI workflow. |
-| **2. Cloud Infrastructure (IaC)** | [`github.com/ahyahya1616/mlops_infrastructure`](https://github.com/ahyahya1616/mlops_infrastructure) | Modular Terraform provisioning VPC, EKS `v1.37`, eBPF VPC CNI, OIDC Provider, Amazon ECR, Encrypted S3, IAM IRSA Role, and Kubernetes `financial-data-sa`. |
-| **3. Kubernetes Manifests (GitOps)** | [`github.com/ahyahya1616/mlops_k8s_manifests`](https://github.com/ahyahya1616/mlops_k8s_manifests) | Kyverno Helm installer & `ClusterPolicy` manifests, eBPF `NetworkPolicy` isolation rules, Batch Job workload, Kubeflow Pipelines, and automated exploit test suite. |
+| **1. Application & CI** | [`github.com/zerotrust-mlops/devsecops-data-factory`](https://github.com/zerotrust-mlops/devsecops-data-factory) | Python financial ingestion agent (`scraper.py`), hardened multi-stage `Dockerfile`, pinned `requirements.txt`, GitHub Actions + Trivy CI workflow. |
+| **2. Cloud Infrastructure (IaC)** | [`github.com/zerotrust-mlops/mlops_infrastructure`](https://github.com/zerotrust-mlops/mlops_infrastructure) | Modular Terraform provisioning VPC, EKS `v1.37`, eBPF VPC CNI, OIDC Provider, Amazon ECR, Encrypted S3, IAM IRSA Role, and Kubernetes `financial-data-sa`. |
+| **3. Kubernetes Manifests (GitOps)** | [`github.com/zerotrust-mlops/mlops_k8s_manifests`](https://github.com/zerotrust-mlops/mlops_k8s_manifests) | Kyverno Helm installer & `ClusterPolicy` manifests, eBPF `NetworkPolicy` isolation rules, Batch Job workload, and automated exploit test suite. |
 
 ---
 

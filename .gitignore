@@ -42,9 +42,12 @@ ENV/
 !README.md
 !PROJECT_HANDOVER_AND_ARCHITECTURE.md
 
-# Infrastructure repo (tracked independently by https://github.com/ahyahya1616/mlops_infrastructure)
+# Infrastructure repo (tracked independently by https://github.com/zerotrust-mlops/mlops_infrastructure)
 mlops_infrastructure/
 
-# Kubernetes manifests repo (tracked independently by https://github.com/ahyahya1616/mlops_k8s_manifests)
+# Kubernetes manifests repo (tracked independently by https://github.com/zerotrust-mlops/mlops_k8s_manifests)
 mlops_k8s_manifests/
+
+# GitHub Organization profile template (mirrors zerotrust-mlops/.github repository)
+org_github_profile/
 

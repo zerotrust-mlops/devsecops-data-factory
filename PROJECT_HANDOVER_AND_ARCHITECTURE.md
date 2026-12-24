@@ -55,9 +55,9 @@ The codebase is strictly decoupled across three dedicated Git repositories:
 
 | Repository Name | Local Path | Remote GitHub URL | Purpose & Contents |
 | :--- | :--- | :--- | :--- |
-| **Application Repo** | `/home/yahya-ahmane/mlops_project` | `https://github.com/ahyahya1616/devsecops-data-factory.git` | Python ingestion agent (`scraper.py`), `Dockerfile`, requirements, pipeline scripts. |
-| **Infrastructure Repo** | `/home/yahya-ahmane/mlops_project/mlops_infrastructure` | `https://github.com/ahyahya1616/mlops_infrastructure.git` | Modular Terraform for VPC, EKS cluster, Node Groups, ECR, S3, and IRSA IAM bindings. |
-| **Manifests Repo** | `/home/yahya-ahmane/mlops_project/mlops_k8s_manifests` | `https://github.com/ahyahya1616/mlops_k8s_manifests.git` | Kyverno policies, eBPF NetworkPolicies, KFP standalone manifests, and automated exploit tests. |
+| **Application Repo** | `/home/yahya-ahmane/mlops_project` | `https://github.com/zerotrust-mlops/devsecops-data-factory.git` | Python ingestion agent (`scraper.py`), `Dockerfile`, requirements, pipeline scripts. |
+| **Infrastructure Repo** | `/home/yahya-ahmane/mlops_project/mlops_infrastructure` | `https://github.com/zerotrust-mlops/mlops_infrastructure.git` | Modular Terraform for VPC, EKS cluster, Node Groups, ECR, S3, and IRSA IAM bindings. |
+| **Manifests Repo** | `/home/yahya-ahmane/mlops_project/mlops_k8s_manifests` | `https://github.com/zerotrust-mlops/mlops_k8s_manifests.git` | Kyverno policies, eBPF NetworkPolicies, KFP standalone manifests, and automated exploit tests. |
 
 ---
 
